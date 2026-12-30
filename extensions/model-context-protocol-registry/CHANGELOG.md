@@ -1,5 +1,9 @@
 # Model Context Protocol Registry Changelog
 
+## [Add ExhibitDay MCP Server] - {PR_MERGE_DATE}
+
+- Add ExhibitDay to the official registry for planning trade shows and conferences: events, tasks, booth services, staff travel, shipments, booth assets and budgets. Hosted Streamable HTTP server at https://mcp.exhibitday.com/mcp with OAuth sign-in (no API key), a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients. An ExhibitDay account is required; the free plan is included.
+
 ## [Add RaiseKit: Find Investors MCP Server] - 2027-01-01
 
 - Add RaiseKit: Find Investors to the official registry: find and match investors, maintain fundraising pipelines, log interactions, and prepare follow-up drafts for approval. Hosted Streamable HTTP server at https://raisekit.co/api/mcp with OAuth sign-in, a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients. Limited free usage; term-sheet review requires a paid plan.
